@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Interlinear</title>
+<link rel="stylesheet" href="panel.css"></head>
+<body>
+  <h1>Interlinear</h1>
+  <section>
+    <h2>What the second line says</h2>
+    <label><input type="radio" name="mode" value="plain" checked> Plain language</label>
+    <label><input type="radio" name="mode" value="jargon"> Expand the jargon</label>
+    <label><input type="radio" name="mode" value="implication"> What it means for me</label>
+    <label><input type="radio" name="mode" value="level"> Reading level</label>
+  </section>
+  <section id="level-section">
+    <h2>Reading level</h2>
+    <input type="range" id="level" min="1" max="7" value="3" aria-label="Reading level">
+    <div class="ends"><span>simpler</span><span>as written</span></div>
+  </section>
+  <footer>
+    <p id="usage" class="hint">0 paragraphs glossed</p>
+    <p id="budget" class="hint" hidden></p>
+    <button id="toggle" type="button">Gloss this page</button>
+    <p class="hint">The original text is never changed. Press Esc to hide glosses.</p>
+  </footer>
+  <script type="module" src="panel.js"></script>
+</body>
+</html>

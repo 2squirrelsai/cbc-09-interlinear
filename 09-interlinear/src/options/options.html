@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Interlinear — Options</title>
+<link rel="stylesheet" href="../panel/panel.css"></head>
+<body>
+  <h1>Interlinear</h1>
+  <p style="color:var(--cbc-ink2);max-width:60ch">
+    Most paragraphs are handled on your machine, for free. Only genuinely dense ones
+    are sent to Claude, and only with your API key.
+  </p>
+  <h2>Difficulty threshold</h2>
+  <input type="range" id="threshold" min="20" max="80" value="45">
+  <p class="hint">Paragraphs scoring above this go to Claude. Lower = better glosses,
+     higher cost.</p>
+  <h2>Budget per page</h2>
+  <input type="number" id="budget" min="1000" step="1000" value="20000">
+  <p class="hint">Glossing pauses when reached. It never continues silently.</p>
+  <h2>Reading level</h2>
+  <label><input type="checkbox" id="showGrades"> Show grade numbers on the slider</label>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

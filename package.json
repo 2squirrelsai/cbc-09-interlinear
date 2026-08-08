@@ -1,0 +1,20 @@
+{
+  "name": "cbc-09-interlinear",
+  "private": true,
+  "type": "module",
+  "description": "Adds a second line under each paragraph: plain language, jargon expanded, or your reading level. The original stays put.",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "verify": "node tools/verify.mjs",
+    "verify:mv3": "node tools/verify-mv3.mjs .",
+    "verify:fixtures": "node tools/verify-fixtures.mjs",
+    "loadtest": "node tools/loadtest.mjs",
+    "icons": "node tools/icons.mjs",
+    "test": "node --test \"00-claude-browser-core/test/*.test.js\"",
+    "check": "npm test && npm run verify:fixtures && npm run build && npm run verify && npm run verify:mv3 && node tools/verify-mv3.mjs dist"
+  },
+  "devDependencies": {
+    "esbuild": "^0.23.0",
+    "playwright": "^1.47.0"
+  }
+}
